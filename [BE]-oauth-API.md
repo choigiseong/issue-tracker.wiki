@@ -1,5 +1,8 @@
 # Web
 
+![image](https://user-images.githubusercontent.com/60220562/122630602-e6a8eb80-d0ff-11eb-9e33-b2fb99c93e49.png)
+기본 flow  
+
 1. https://github.com/login/oauth/authorize?client_id=4e0168ba02f62f435d04 
 git 로그인 페이지로 이동
 
