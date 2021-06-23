@@ -9,7 +9,7 @@ git 로그인 페이지로 이동
 2. http://localhost:3000/git/auth?code=39fe881a1ffde886b402
 리다이렉트된 곳에서 code를 얻는다.(39fe881a1ffde886b402)
 
-3. http://3.35.2.191/git/login?code=39fe881a1ffde886b402
+3. http://52.78.45.48:8080/git/login/web?code=39fe881a1ffde886b402
 코드를 붙여서 백엔드 서버에 요청 post
 
 4.![image](https://user-images.githubusercontent.com/60220562/122630534-64202c00-d0ff-11eb-85fb-578c52474c19.png)
@@ -25,7 +25,7 @@ git 로그인 페이지로 이동
 2. ios앱?code=39fe881a1ffde886b402
 리다이렉트된 곳에서 code를 얻는다.(39fe881a1ffde886b402)
 
-3. http://3.35.141.227:8080/git/login/ios?code=39fe881a1ffde886b402
+3. http://52.78.45.48:8080/git/login/ios?code=39fe881a1ffde886b402
 코드를 붙여서 백엔드 서버에 요청  post
 
 4.![image](https://user-images.githubusercontent.com/60220562/122630534-64202c00-d0ff-11eb-85fb-578c52474c19.png)
